@@ -1,0 +1,27 @@
+{
+  "name": "rk-veritas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Probot app",
+  "author": "RKBobe",
+  "license": "ISC",
+  "scripts": {
+    "build": "tsc",
+    "start": "probot run ./lib/index.js",
+    "dev": "ts-node-dev src/server.ts"
+  },
+  "dependencies": {
+    "probot": "^13.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "nock": "^14.0.5",
+    "smee-client": "^2.0.0",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">= 18"
+  }
+}
